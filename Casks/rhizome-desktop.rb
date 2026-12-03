@@ -1,6 +1,6 @@
 cask "rhizome-desktop" do
-  version "0.55.0"
-  sha256 "337d2a086495d34b160c25fc3f827217698afa996ef47da68a02732a7636c5ba"
+  version "0.56.0"
+  sha256 "d50ae82164e56755bbf06092ce04229792cf6bf19b3e053f227eb54fa21fe813"
 
   url "https://github.com/atomicobject/rhizome/releases/download/v#{version}/Rhizome-macos-arm64.dmg"
   name "Rhizome"
