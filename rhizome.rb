@@ -2,25 +2,25 @@
 class Rhizome < Formula
   desc "Repository knowledge graph for agents"
   homepage "https://github.com/atomicobject/rhizome"
-  version "0.56.0"
+  version "0.57.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/atomicobject/rhizome/releases/download/v0.56.0/rhizome-darwin-arm64.tar.gz"
-      sha256 "2ea04f84b4acca36d0445d2c0bb20f8000e6cf5075ba56e9869b11375411c04e"
+      url "https://github.com/atomicobject/rhizome/releases/download/v0.57.0/rhizome-darwin-arm64.tar.gz"
+      sha256 "34c6404e8da7fd44bc91a295df9b796395677c535ccf94a326213f6ed211c874"
     else
-      url "https://github.com/atomicobject/rhizome/releases/download/v0.56.0/rhizome-darwin-amd64.tar.gz"
-      sha256 "0c09196e8055d6298e2a192bdd8434b6a9b3fa48e8c189716738e1b37023f976"
+      url "https://github.com/atomicobject/rhizome/releases/download/v0.57.0/rhizome-darwin-amd64.tar.gz"
+      sha256 "89797a0f647f0abd40aca99ea814d716c1a1b74867bff02ed2f513d1cdf0a844"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/atomicobject/rhizome/releases/download/v0.56.0/rhizome-linux-arm64.tar.gz"
-      sha256 "80a8256da41ff83d7b275342ec70ad40b3e052bde38e6bcdecc5d1ec73f29d87"
+      url "https://github.com/atomicobject/rhizome/releases/download/v0.57.0/rhizome-linux-arm64.tar.gz"
+      sha256 "7f251d70c3e64c0c7bfc7f1bfa0644a6c0304668570cb7eb04a69cf0ac7e56db"
     else
-      url "https://github.com/atomicobject/rhizome/releases/download/v0.56.0/rhizome-linux-amd64.tar.gz"
-      sha256 "c95c1f12b08a822d7c60dc4ec46a8b48f7ea68251fa747a2dbf702cef1b14757"
+      url "https://github.com/atomicobject/rhizome/releases/download/v0.57.0/rhizome-linux-amd64.tar.gz"
+      sha256 "15624cfe164cbb5b5e244b6c0bd61c8d6f0abe1c394ec11a25e04cecaf39ece0"
     end
   end
 
